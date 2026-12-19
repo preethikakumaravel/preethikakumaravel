@@ -1,24 +1,24 @@
 <div align="center">
-  <a href="#user-content-stats"><img src="https://raw.githubusercontent.com/preethikakumaravel/preethikakumaravel/f9d5c43098696ad13bf3808cdcc60510dd77880c/assets/hero.svg" alt="PREETHS: pixel night scene with a cat in headphones walking by. Press start to scroll down" width="100%"/></a>
+  <a href="#user-content-stats"><img src="https://raw.githubusercontent.com/preethikakumaravel/preethikakumaravel/8403d92386aac8a65524a37360b9cd088613b1be/assets/hero.svg" alt="PREETHS: pixel night scene with a cat in headphones walking by. Press start to scroll down" width="100%"/></a>
 </div>
 
-<a id="stats" href="#user-content-stats"><img src="https://raw.githubusercontent.com/preethikakumaravel/preethikakumaravel/f9d5c43098696ad13bf3808cdcc60510dd77880c/assets/h-stats.svg" alt="GitHub stats" width="100%"/></a>
+<a id="stats" href="#user-content-stats"><img src="https://raw.githubusercontent.com/preethikakumaravel/preethikakumaravel/8403d92386aac8a65524a37360b9cd088613b1be/assets/h-stats.svg" alt="GitHub stats" width="100%"/></a>
 
-<img src="https://raw.githubusercontent.com/preethikakumaravel/preethikakumaravel/f9d5c43098696ad13bf3808cdcc60510dd77880c/assets/player-card.svg" alt="Git stats: contributions, commits, pull requests, issues, repos, stars, streak and top languages" width="100%"/>
+<img src="https://raw.githubusercontent.com/preethikakumaravel/preethikakumaravel/8403d92386aac8a65524a37360b9cd088613b1be/assets/player-card.svg" alt="Git stats: contributions, commits, pull requests, issues, repos, stars, streak and top languages" width="100%"/>
 
-<img src="https://raw.githubusercontent.com/preethikakumaravel/preethikakumaravel/f9d5c43098696ad13bf3808cdcc60510dd77880c/assets/h-map.svg" alt="Contribution graph" width="100%"/>
+<img src="https://raw.githubusercontent.com/preethikakumaravel/preethikakumaravel/8403d92386aac8a65524a37360b9cd088613b1be/assets/h-map.svg" alt="Contribution graph" width="100%"/>
 
-<img src="https://raw.githubusercontent.com/preethikakumaravel/preethikakumaravel/f9d5c43098696ad13bf3808cdcc60510dd77880c/assets/world-map.svg" alt="My real contribution graph morphing into my name" width="100%"/>
+<img src="https://raw.githubusercontent.com/preethikakumaravel/preethikakumaravel/8403d92386aac8a65524a37360b9cd088613b1be/assets/world-map.svg" alt="My real contribution graph morphing into my name" width="100%"/>
 
 <sub>↑ my real contribution graph. wait a few seconds, the cat shows up.</sub>
 
-<img src="https://raw.githubusercontent.com/preethikakumaravel/preethikakumaravel/f9d5c43098696ad13bf3808cdcc60510dd77880c/assets/h-inventory.svg" alt="Inventory" width="100%"/>
+<img src="https://raw.githubusercontent.com/preethikakumaravel/preethikakumaravel/8403d92386aac8a65524a37360b9cd088613b1be/assets/h-inventory.svg" alt="Inventory" width="100%"/>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,python,html,css,react,nodejs,git,github,vscode&perline=10" alt="Tech stack"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/preethikakumaravel/preethikakumaravel/f9d5c43098696ad13bf3808cdcc60510dd77880c/assets/h-quests.svg" alt="Quest log" width="100%"/>
+<img src="https://raw.githubusercontent.com/preethikakumaravel/preethikakumaravel/8403d92386aac8a65524a37360b9cd088613b1be/assets/h-quests.svg" alt="Quest log" width="100%"/>
 
 | QUEST | STATUS | REWARD |
 |---|:-:|:-:|
@@ -27,7 +27,7 @@
 | 🐛 [**autodump_caterpillar**](https://github.com/preethikakumaravel/autodump_caterpillar)<br/><sub>a little HTML build, peek inside</sub> | 🟨 SIDE QUEST | ⭐⭐ |
 | 🧠 **AI agents & memory systems** | ⬜ LOADING… | ❔ |
 
-<img src="https://raw.githubusercontent.com/preethikakumaravel/preethikakumaravel/f9d5c43098696ad13bf3808cdcc60510dd77880c/assets/h-continue.svg" alt="Continue?" width="100%"/>
+<img src="https://raw.githubusercontent.com/preethikakumaravel/preethikakumaravel/8403d92386aac8a65524a37360b9cd088613b1be/assets/h-continue.svg" alt="Continue?" width="100%"/>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/preethika-kumaravel-57266034a/"><img src="https://img.shields.io/badge/▶_CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
